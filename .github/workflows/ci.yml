@@ -35,7 +35,7 @@ jobs:
       run: npx --yes c8 --reporter=text-lcov --reporter=text npm test
     - name: Upload coverage to Codecov (Node 22.x only)
       if: matrix.node-version == '22.x'
-      uses: codecov/codecov-action@v7.1.1
+      uses: codecov/codecov-action@v7.2.0
       with:
         files: ./coverage/lcov.info
         token: ${{ secrets.CODECOV_TOKEN }}
